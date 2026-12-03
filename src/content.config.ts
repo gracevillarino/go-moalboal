@@ -94,7 +94,7 @@ const living = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
-    category: z.enum(['moving', 'cost-of-living', 'internet', 'renting', 'healthcare']),
+    category: z.enum(['moving', 'cost-of-living', 'internet', 'renting', 'healthcare', 'language']),
     barangay: barangay.optional(),
     readingMinutes: z.number().int().min(1),
     reviewStatus: z.enum(['local-review-draft', 'locally-reviewed']).default('local-review-draft'),
